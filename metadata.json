@@ -1,0 +1,6 @@
+{
+  "name": "ParkWatch",
+  "description": "Free offline hotspot CCTV with on-device detection, Hindi/English voice alerts, local recording, WhatsApp sharing, plus optional one-time paid remote access and owner cost-control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
